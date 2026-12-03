@@ -354,12 +354,6 @@ package directory as well as unsetting the variable.
 * [gnutls-build](https://github.com/mpvkit/gnutls-build)
 * [openssl-build](https://github.com/mpvkit/openssl-build)
 
-## Donation
-
-If you appreciate my current work, you can buy me a cup of coffee ☕️.
-
-[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/C0C410P7UN)
-
 ## License
 
 `MPVKit` source alone is licensed under the LGPL v3.0.
