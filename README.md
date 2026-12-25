@@ -6,7 +6,7 @@
 
 > MPVKit is only suitable for learning `libmpv` and will not be maintained too frequently.
 
-`MPVKit` is the iOS/iPadOS player package used by Eclipse. Its Swift Package product and release artifacts target iPhone and iPad only.
+`MPVKit` is the iOS/iPadOS player package used by Eclipse-S. Its Swift Package product and release artifacts target iPhone and iPad only.
 
 It includes scripts to build `mpv` native libraries.
 
